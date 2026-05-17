@@ -1,0 +1,25 @@
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 数据集（GDF/MAT 文件体积大）
+Data/
+
+# 模型检查点
+Models/
+
+# 训练/测试输出
+Outputs/
+
+# 生成的图表
+Figure/
+
+# 论文相关大文件
+*.pdf
+paper_extracted.txt
+Taking_the_Advantages_of_User_Diversity_to_Enhance_WiFi-Based_Gesture_Recognition.txt
+
+# Jupyter notebook（含输出，体积大）
+*.ipynb
+.ipynb_checkpoints/
